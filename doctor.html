@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Our Doctors</title>
+</head>
+<body>
+<h1>Our Doctors</h1>
+<div class="controls">
+    Doctor card number:<input type="number"><br>
+    <input type="text" id="searchInput" placeholder="Search by name or specialization"><br>
+    <select id="deptFilter">
+        <option value="all">All Departments</option>
+        <option value="general">General Medicine</option>
+        <option value="dental">Dental</option>
+        <option value="ortho">Orthopedics</option>
+        <option value="pediatrics">Pediatrics</option>
+    </select>
+</div>
+<div id="doctorList" class="doctor-container"></div>
+
+<script src="doctors.js"></script>
+</body>
+</html>
